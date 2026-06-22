@@ -53,3 +53,7 @@ body {
 .lk-participant-metadata {
   display: none;
 }
+.lk-participant-media-video {
+    object-fit: contain !important;
+    border-radius: 0 !important; /* Optional: removes rounded corners if you have black bars */
+}
